@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Failed Calculator :,D</title>
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="color: white; background-color: black;">
+    <div class="container bg-dark mt-3 p-4 rounded-4">
+        <div class="row">
+            <div class="heading bg-info p-2 rounded-3 text-center">
+                <h1>Hio I will help you find the Area of a Circle :D</h1>
+                <p>Press the buttons below to solve for the area!</p>
+            </div> 
+            <div class="col-sm-12">
+                <label for="r">Radius:</label><br>
+                <input type="number" id="r" name="r" style="width: 490px;" placeholder="radius...">
+            </div>
+            <div class="col-sm-12">
+                <label for="result">Area:</label><br>
+                <input type="number" id="result" name="result" style="width: 490px;" placeholder="doesn't work" readonly>
+            </div>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="area()">
+            Get the Area
+        </button>
+        <button type="button" class="btn btn-success" onclick="window.location.reload()">
+            Refresh
+        </button>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
